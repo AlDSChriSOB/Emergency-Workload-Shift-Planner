@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "real_calls": 29373,
+  "auth": true,
+  "forecast_validation": {
+    "period_start": "2025-09-17T00:00:00-07:00",
+    "period_end_exclusive": "2025-10-01T00:00:00-07:00",
+    "zone_hours": 8064,
+    "model_mae": 0.39588,
+    "last_week_mae": 0.47768,
+    "unit": "calls per zone-hour",
+    "note": "Forward-only operational sanity check on historical demand; this does not validate staffing or response times."
+  },
+  "persistence_after_restart": false
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "real_demand_dashboard": true,
+  "forecast_check": true,
+  "capacity_scenario": true,
+  "draft_review_approval": true,
+  "manifest_and_audit_download": true,
+  "desktop_and_mobile": true,
+  "browser_errors": []
+}

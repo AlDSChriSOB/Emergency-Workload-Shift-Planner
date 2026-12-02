@@ -2,6 +2,10 @@
 
 A workplace planning application for a service operations manager: inspect real dispatch workload, forecast demand by coarse zone, enter shift assumptions, allocate a crew budget, save a draft, record review and approval, and export a staffing manifest with its audit history.
 
+![Shift planning workspace](evidence/desktop.png)
+
+[Verified deployment run](https://github.com/AlDSChriSOB/Emergency-Workload-Shift-Planner/actions/runs/46807375773): 11 PostgreSQL tests, desktop/mobile browser workflow, manifest/report downloads and restart persistence passed. `VERIFICATION.json` identifies the tested application commit.
+
 ## Run
 
 ```bash
